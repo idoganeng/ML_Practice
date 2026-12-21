@@ -5,7 +5,7 @@ from sklearn.metrics import accuracy_score , confusion_matrix
 import matplotlib.pyplot as plt
 #veri seti inceleme
 iris = load_iris()
-
+ 
 #
 X = iris.data
 y = iris.target
