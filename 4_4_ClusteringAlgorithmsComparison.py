@@ -9,8 +9,13 @@ noisy_moons = datasets.make_moons(n_samples ,  noise =  0.05)
 blobs = datasets.make_blobs(n_samples)
 no_structure = np.random.rand(n_samples , 2) , None
 
-clustering_names = ["MiniBatchKMeans" , "SpectralClustering" ,"Ward" ,
-                    "AgglomerativeClustering" , "DBSCAN" , "Birch"]
+clustering_names = [
+    "MiniBatchKMeans",
+    "Ward",
+    "SpectralClustering",
+    "DBSCAN",
+    "AverageLinkage",
+    "Birch"        ]
 
 colors = np.array(["b" , "g" ,"r" ,"c" ,"m" ,"y" ])
 datasets = [noisy_circles , noisy_moons , blobs , no_structure]
